@@ -3,7 +3,7 @@
 
 package:
   name: r-gdistance
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cac066b941eb128e06156274dcbd5db1167b5867aa66954df8525c335ab07e1d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
